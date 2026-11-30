@@ -1,0 +1,6 @@
+group,representative,seq_length_bp,n_orfs,orf_length_bp,strand,frame,start,end,protein_length_aa,second_longest_bp
+1,outlet_01_seq068,3552,1,3411,+,1,142,3552,1136,0
+2,outlet_05_seq033,3507,3,3231,+,1,277,3507,1076,804
+3,outlet_02_seq053,3564,3,3270,+,1,295,3564,1089,1521
+4,outlet_05_seq074,3489,4,3222,+,1,268,3489,1073,417
+5,outlet_08_seq092,3615,1,3465,+,1,151,3615,1154,0
